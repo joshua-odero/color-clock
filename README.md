@@ -1,5 +1,6 @@
 # color-clock
 A simple CSS styled React JS app that displays a dynamic clock using date-fns package.
+![Color Clock Demo](Assets/color-clock-demo.webm)
 
 
 ## Prerequisites
@@ -23,6 +24,10 @@ git clone <SSH/Http path>
 
 ## Installing dependencies
 Switch to the app directory using the **cd** command, Use **npm** to install the project dependencies and install the **date-fns** package:
+
+```bash
+cd color-clock
+```
 
 ```bash
 npm install
